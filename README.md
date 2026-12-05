@@ -18,7 +18,7 @@ applies, your company's rules, and a reply you can edit.
 [![Python](https://img.shields.io/badge/Python_3.12-3776AB?logo=python&logoColor=white)](services/api)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](web)
 
-**[Open the live demo](https://contract-copilot-ordg3tjh7a-as.a.run.app)** · built for the Google Cloud **AI Builder Cup 2026**, theme *Future of Work & Enterprise Productivity*
+Built for the Google Cloud **AI Builder Cup 2026**, theme *Future of Work & Enterprise Productivity*. The hosted demo was shut down on 5 December 2026; run it locally with the setup below.
 
 </div>
 
