@@ -18,7 +18,7 @@ applies, your company's rules, and a reply you can edit.
 [![Python](https://img.shields.io/badge/Python_3.12-3776AB?logo=python&logoColor=white)](services/api)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](web)
 
-Built for the Google Cloud **AI Builder Cup 2026**, theme *Future of Work & Enterprise Productivity*. The hosted demo was shut down on 5 December 2026; run it locally with the setup below.
+Built for the Google Cloud **AI Builder Cup 2026**, theme *Future of Work & Enterprise Productivity*. A hosted demo runs on Cloud Run until mid-January 2027; you can also run it locally with the setup below.
 
 </div>
 
